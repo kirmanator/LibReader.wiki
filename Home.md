@@ -18,6 +18,7 @@
 Once all dependencies have been installed, ensure that you're able to access both the ng and dotnet cli:
 - navigate to `LibraryAPI/LibraryApp` and run `ng --version`
 - navigate to `LibraryAPI/LIbraryAPI` and run `dotnet help`
+
 An error with either of these commands in their respective locations may indicate that they haven't been properly installed.
 
 ## Running LibReader
