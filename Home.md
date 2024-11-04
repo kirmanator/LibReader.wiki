@@ -3,15 +3,15 @@
 ## Dependencies
 
 1. .NET 8
-- https://dotnet.microsoft.com/en-us/download/dotnet/8.0
-- Ensure that you download the latest version of `ASP.NET Core Runtime` (8.0.10 in this case)
+<br>&nbsp;&nbsp;&nbsp;&nbsp; - https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+<br>&nbsp;&nbsp;&nbsp;&nbsp; - Ensure that you download the latest version of `ASP.NET Core Runtime` (8.0.10 in this case)
 2. Angular 18
-- https://angular.dev/tools/cli/setup-local
-3a. SQL Server 16
-- https://www.microsoft.com/en-us/sql-server/sql-server-downloads
-- Be sure to Download the `Express` version
-- When generating a new server instance, be sure to name it `SQLEXPRESS2022`
-3b. Install a SQL client of your choosing to interact with the SQL server database
+<br>&nbsp;&nbsp;&nbsp;&nbsp; - https://angular.dev/tools/cli/setup-local
+3. SQL Server 16
+<br>&nbsp;&nbsp;&nbsp;&nbsp; a. https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Download the version found under `Express`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - When generating a new server instance, name it `SQLEXPRESS2022`
+<br>&nbsp;&nbsp;&nbsp;&nbsp; b. (Optional) Install a SQL client of your choosing to interact with the SQL server database
 
 ## Setup
 
