@@ -12,7 +12,7 @@
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 Download the version found under `Express`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 When generating a new server instance, name it `SQLEXPRESS2022`
 <br>&nbsp;&nbsp;&nbsp;&nbsp; b. Install a SQL client of your choosing to interact with the SQL server database
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 In the `sql` folder is a file called `setyp.sql`. Once your connection to your server instance has been established, run this script to create and populate your tables with sample data. In the same folder lies a second script `teardown.sql` to drop all tables, for anyone who would like to make edits or expansions.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 In the `sql` folder is a file called `setyp.sql`. Once your connection to your server instance has been established, run this script to create and populate your tables with sample data. In the same folder lies a second script `teardown.sql` to drop all tables, for anyone who would like to make edits or expansions to the existing schema.
 ## Setup
 
 Once all dependencies have been installed and your database has been set up, ensure that you're able to access both the `ng` and `dotnet` cli:
