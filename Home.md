@@ -1,21 +1,21 @@
-# Lib Reader Wiki
+# Lib Reader Wiki :books:
 
 ## Dependencies
 
 1. .NET 8
-<br>&nbsp;&nbsp;&nbsp;&nbsp; - https://dotnet.microsoft.com/en-us/download/dotnet/8.0
-<br>&nbsp;&nbsp;&nbsp;&nbsp; - Ensure that you download the latest version of `ASP.NET Core Runtime` (8.0.10 in this case)
+<br>&nbsp;&nbsp;&nbsp;&nbsp; 📘 https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+<br>&nbsp;&nbsp;&nbsp;&nbsp; 📘 Ensure that you download the latest version of `ASP.NET Core Runtime` (8.0.10 in this case)
 2. Angular 18
-<br>&nbsp;&nbsp;&nbsp;&nbsp; - https://angular.dev/tools/cli/setup-local
+<br>&nbsp;&nbsp;&nbsp;&nbsp; 📕 https://angular.dev/tools/cli/setup-local
 3. SQL Server 16
 <br>&nbsp;&nbsp;&nbsp;&nbsp; a. https://www.microsoft.com/en-us/sql-server/sql-server-downloads
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Download the version found under `Express`
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - When generating a new server instance, name it `SQLEXPRESS2022`
-<br>&nbsp;&nbsp;&nbsp;&nbsp; b. (Optional) Install a SQL client of your choosing to interact with the SQL server database
-
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 Download the version found under `Express`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 When generating a new server instance, name it `SQLEXPRESS2022`
+<br>&nbsp;&nbsp;&nbsp;&nbsp; b. Install a SQL client of your choosing to interact with the SQL server database
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📙 In the `sql` folder is a file called `setyp.sql`. Once your connection to your server instance has been established, run this script to create and populate your tables with sample data. In the same folder lies a second script `teardown.sql` to drop all tables, for anyone who would like to make edits or expansions.
 ## Setup
 
-Once all dependencies have been installed, ensure that you're able to access both the ng and dotnet cli:
+Once all dependencies have been installed and your database has been set up, ensure that you're able to access both the `ng` and `dotnet` cli:
 - navigate to `LibraryAPI/LibraryApp` and run `ng --version`
 - navigate to `LibraryAPI/LIbraryAPI` and run `dotnet help`
 
